@@ -1,0 +1,1704 @@
+{
+  "batches": [
+    {
+      "generated": "2026-08-30 15:48:30",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 1e-06,
+      "methods": [
+        "npo"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "runs": [
+        {
+          "run_id": "study_npo_1B_s0",
+          "status": "ok",
+          "minutes": 38.0
+        },
+        {
+          "run_id": "study_npo_1B_s1",
+          "status": "ok",
+          "minutes": 39.7
+        },
+        {
+          "run_id": "study_npo_1B_s2",
+          "status": "ok",
+          "minutes": 39.5
+        }
+      ]
+    },
+    {
+      "generated": "2026-10-13 19:08:13",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 1e-08,
+      "methods": [
+        "ga"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "b8e870730a842987c4ab6db0299981c50d596dca",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-13 20:03:40",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 5e-08,
+      "methods": [
+        "graddiff"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "b8e870730a842987c4ab6db0299981c50d596dca",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-13 20:57:35",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 1e-08,
+      "methods": [
+        "npo"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "b8e870730a842987c4ab6db0299981c50d596dca",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-14 05:19:02",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 1e-08,
+      "methods": [
+        "ga"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "random",
+      "control_scale": 540.0,
+      "git": {
+        "commit": "a4768f09950b7ec175aac43f58cbf42879d38610",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-14 06:36:17",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 5e-08,
+      "methods": [
+        "graddiff"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "random",
+      "control_scale": 320.0,
+      "git": {
+        "commit": "a4768f09950b7ec175aac43f58cbf42879d38610",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-14 07:50:00",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 1e-08,
+      "methods": [
+        "npo"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "random",
+      "control_scale": 480.0,
+      "git": {
+        "commit": "a4768f09950b7ec175aac43f58cbf42879d38610",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-14 09:35:34",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 1e-08,
+      "methods": [
+        "ga"
+      ],
+      "seeds": [
+        1,
+        2
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "a4768f09950b7ec175aac43f58cbf42879d38610",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-14 11:25:17",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 5e-08,
+      "methods": [
+        "graddiff"
+      ],
+      "seeds": [
+        1,
+        2
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "a4768f09950b7ec175aac43f58cbf42879d38610",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-14 13:12:42",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 1e-08,
+      "methods": [
+        "npo"
+      ],
+      "seeds": [
+        1,
+        2
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "a4768f09950b7ec175aac43f58cbf42879d38610",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-14 21:25:44",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 5e-08,
+      "methods": [
+        "graddiff"
+      ],
+      "seeds": [
+        1
+      ],
+      "control": "random",
+      "control_scale": 450.0,
+      "git": {
+        "commit": "87d67557b1e028c9952851466f4e53caa9ee1402",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-14 22:42:38",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 5e-08,
+      "methods": [
+        "graddiff"
+      ],
+      "seeds": [
+        2
+      ],
+      "control": "random",
+      "control_scale": 340.0,
+      "git": {
+        "commit": "87d67557b1e028c9952851466f4e53caa9ee1402",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-14 23:51:07",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 5e-08,
+      "methods": [
+        "graddiff"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "87d67557b1e028c9952851466f4e53caa9ee1402",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-15 00:57:32",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 1e-08,
+      "methods": [
+        "ga"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "87d67557b1e028c9952851466f4e53caa9ee1402",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-15 01:50:07",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 1e-08,
+      "methods": [
+        "ga"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "87d67557b1e028c9952851466f4e53caa9ee1402",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-17 07:24:55",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unasked"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "57acd4d68ec6b9f60f86ea395b2f1d63a9cc293e",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-17 09:47:37",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unasked"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "random",
+      "control_scale": 10.0,
+      "git": {
+        "commit": "cbe6e411405a8c1e10689bbb483405c34dc51692",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-17 10:50:57",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unasked"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "197bafdc5b7be5511aa969c1b2c318ced53b0646",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-17 11:56:30",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unaskedg"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "db84af91b5482c03fb01db996b5a91d5a665a734",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-17 13:02:14",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unaskedg"
+      ],
+      "seeds": [
+        1
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "89107450a279a515723cf49354eba9c4702f4ce8",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-17 14:07:48",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unaskedg"
+      ],
+      "seeds": [
+        2
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "0110f0634333185f7a6b8349309c14a8e097f4ca",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-17 15:26:05",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unaskedg"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "random",
+      "control_scale": 10.0,
+      "git": {
+        "commit": "9a5438e3469a7a39dca36525aa6a50cb5ab39903",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-17 16:30:04",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 5e-08,
+      "methods": [
+        "graddiffg"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "c19f0ebc3226ec32bd93e05b8d953e4c737f0710",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-17 17:34:26",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unaskedg"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "0f97941882a6e0e9187d8af679d9d08ec7ca83ad",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-17 18:40:29",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unaskedg"
+      ],
+      "seeds": [
+        1
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "64633a916d0fdff7e88acfd49f4e995ec8e63b85",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-17 19:46:22",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unaskedg"
+      ],
+      "seeds": [
+        2
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "18f217be2ed675c12967cb1fe6821577d8c0dc69",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-17 21:04:57",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unaskedg"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "random",
+      "control_scale": 11.0,
+      "git": {
+        "commit": "4513b581107076e43dbdec96624dfcd1fdb5fb31",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-17 22:24:05",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unaskedg"
+      ],
+      "seeds": [
+        1
+      ],
+      "control": "random",
+      "control_scale": 11.0,
+      "git": {
+        "commit": "6cb196951efac3419080a1d06210d679b63b9738",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-17 23:42:35",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unaskedg"
+      ],
+      "seeds": [
+        2
+      ],
+      "control": "random",
+      "control_scale": 11.0,
+      "git": {
+        "commit": "50399e25717209bc601592dfcd86c7eaf1851e75",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-18 01:55:06",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unaskedg"
+      ],
+      "seeds": [
+        1
+      ],
+      "control": "random",
+      "control_scale": 10.0,
+      "git": {
+        "commit": "988637657bfedbb23387253797b18875d2f13abf",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-18 03:14:33",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unaskedg"
+      ],
+      "seeds": [
+        2
+      ],
+      "control": "random",
+      "control_scale": 11.0,
+      "git": {
+        "commit": "d15461a672ad9e7688e09f0517d04091bde42932",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-18 04:14:57",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 1e-08,
+      "methods": [
+        "ga"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "93d6d395347a31678e633fdc6243d60be1d5ff4b",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-18 05:16:55",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 1e-08,
+      "methods": [
+        "npo"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "99ad6d1aadf28bc734c18895a697b2c623b0a673",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-18 06:10:26",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unasked"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "random",
+      "control_scale": 15.0,
+      "git": {
+        "commit": "a365c4ec8158d351f31dab39ee06cecdcac7590b",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-18 07:24:20",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 1e-08,
+      "methods": [
+        "ga"
+      ],
+      "seeds": [
+        1
+      ],
+      "control": "random",
+      "control_scale": 560.0,
+      "git": {
+        "commit": "a816ff3abd5243d91ec790bdafff199128324127",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-18 08:39:48",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 1e-08,
+      "methods": [
+        "npo"
+      ],
+      "seeds": [
+        1
+      ],
+      "control": "random",
+      "control_scale": 570.0,
+      "git": {
+        "commit": "a816ff3abd5243d91ec790bdafff199128324127",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-18 09:53:50",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 1e-08,
+      "methods": [
+        "ga"
+      ],
+      "seeds": [
+        2
+      ],
+      "control": "random",
+      "control_scale": 520.0,
+      "git": {
+        "commit": "e07c77118b7285e673d7d0842f3b2e6a12e7d342",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-18 11:07:50",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 1e-08,
+      "methods": [
+        "npo"
+      ],
+      "seeds": [
+        2
+      ],
+      "control": "random",
+      "control_scale": 520.0,
+      "git": {
+        "commit": "e07c77118b7285e673d7d0842f3b2e6a12e7d342",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-18 14:48:49",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 5e-08,
+      "methods": [
+        "graddiffg"
+      ],
+      "seeds": [
+        1
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "36c94d83d44fc2aa87c0f868d849db039fcec0a7",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-18 15:53:39",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 5e-08,
+      "methods": [
+        "graddiffg"
+      ],
+      "seeds": [
+        2
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "ae5911deb667fa20ca1773c853b11953a5d48b83",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-18 16:57:42",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unasked"
+      ],
+      "seeds": [
+        1
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "de6214c27ef4d5597d4418d6d1c0c37b131932d2",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-18 18:01:04",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unasked"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "f381c614cfb6feaee9c9696822906a66034102ad",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-18 19:05:02",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unaskedg"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "a0cf5a9638d558c0277bf15e9550a2090a5e140e",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-18 20:10:14",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unaskedg"
+      ],
+      "seeds": [
+        0
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "621d4f0c0a986c1bf61d320324d66ae7da9a44ec",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-18 21:13:14",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unasked"
+      ],
+      "seeds": [
+        2
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "4787decd5de5631bd1b6b3ed3518e736bcb2bca7",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-18 22:16:50",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unasked"
+      ],
+      "seeds": [
+        1
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "7f0b06fc30de4e4d39f53fb5b340e7c39b92e118",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-18 23:20:37",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unasked"
+      ],
+      "seeds": [
+        2
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "e5a26f297bee449cd26622bef0e8832c81790db9",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-19 00:38:20",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unasked"
+      ],
+      "seeds": [
+        1
+      ],
+      "control": "random",
+      "control_scale": 10.0,
+      "git": {
+        "commit": "d114d2de89e594e1881acc0e3b57cc11d4ea69e1",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-19 01:55:08",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unasked"
+      ],
+      "seeds": [
+        2
+      ],
+      "control": "random",
+      "control_scale": 10.0,
+      "git": {
+        "commit": "5b193eb5c649ef6c3e7917d92e6f5711eb532171",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-19 05:10:19",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unaskedg"
+      ],
+      "seeds": [
+        3
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "9a44680bd7220fff74e030f5db94667871ca3d96",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-19 06:05:09",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 5e-08,
+      "methods": [
+        "graddiff"
+      ],
+      "seeds": [
+        3
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "19ac07d8d232ad7810089b41a1256eaa4539342b",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-19 07:25:26",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unaskedg"
+      ],
+      "seeds": [
+        3
+      ],
+      "control": "random",
+      "control_scale": 10.0,
+      "git": {
+        "commit": "0806fc06b060c8fddf8f4b5f3b419cb36965d4f0",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-19 08:31:52",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unaskedg"
+      ],
+      "seeds": [
+        4
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "c2cb5abff56a34e46d516a6bd798edcedb8d1155",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-19 09:27:14",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 5e-08,
+      "methods": [
+        "graddiff"
+      ],
+      "seeds": [
+        4
+      ],
+      "control": "none",
+      "control_scale": 1.0,
+      "git": {
+        "commit": "0ae06dd6688f726a5b41704127b0e6ea1d665cff",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    },
+    {
+      "generated": "2026-10-19 10:46:59",
+      "protocol": "v2",
+      "size": "1B",
+      "sampling": "random",
+      "epochs": 20,
+      "learning_rate": 3e-06,
+      "methods": [
+        "unaskedg"
+      ],
+      "seeds": [
+        4
+      ],
+      "control": "random",
+      "control_scale": 10.0,
+      "git": {
+        "commit": "8633cbca3f5a5b92fa4d78d3bfd110e890d72c9f",
+        "branch": "rishabh-development",
+        "dirty": false
+      }
+    }
+  ],
+  "runs": {
+    "study_npo_1B_s0": {
+      "run_id": "study_npo_1B_s0",
+      "status": "ok",
+      "minutes": 38.0
+    },
+    "study_npo_1B_s1": {
+      "run_id": "study_npo_1B_s1",
+      "status": "ok",
+      "minutes": 39.7
+    },
+    "study_npo_1B_s2": {
+      "run_id": "study_npo_1B_s2",
+      "status": "ok",
+      "minutes": 39.5
+    },
+    "study_v2_ga_1B_s0_lr1e-08": {
+      "run_id": "study_v2_ga_1B_s0_lr1e-08",
+      "status": "ok",
+      "minutes": 52.6,
+      "protocol": "v2",
+      "learning_rate": 1e-08,
+      "finished": "2026-10-13 19:08:13",
+      "commit": "b8e870730a842987c4ab6db0299981c50d596dca"
+    },
+    "study_v2_graddiff_1B_s0_lr5e-08": {
+      "run_id": "study_v2_graddiff_1B_s0_lr5e-08",
+      "status": "ok",
+      "minutes": 55.4,
+      "protocol": "v2",
+      "learning_rate": 5e-08,
+      "finished": "2026-10-13 20:03:40",
+      "commit": "b8e870730a842987c4ab6db0299981c50d596dca"
+    },
+    "study_v2_npo_1B_s0_lr1e-08": {
+      "run_id": "study_v2_npo_1B_s0_lr1e-08",
+      "status": "ok",
+      "minutes": 53.9,
+      "protocol": "v2",
+      "learning_rate": 1e-08,
+      "finished": "2026-10-13 20:57:35",
+      "commit": "b8e870730a842987c4ab6db0299981c50d596dca"
+    },
+    "control_x540_v2_ga_1B_s0_lr1e-08": {
+      "run_id": "control_x540_v2_ga_1B_s0_lr1e-08",
+      "status": "ok",
+      "minutes": 52.1,
+      "protocol": "v2",
+      "learning_rate": 1e-08,
+      "finished": "2026-10-14 05:19:02",
+      "commit": "a4768f09950b7ec175aac43f58cbf42879d38610"
+    },
+    "control_x320_v2_graddiff_1B_s0_lr5e-08": {
+      "run_id": "control_x320_v2_graddiff_1B_s0_lr5e-08",
+      "status": "ok",
+      "minutes": 54.5,
+      "protocol": "v2",
+      "learning_rate": 5e-08,
+      "finished": "2026-10-14 06:36:17",
+      "commit": "a4768f09950b7ec175aac43f58cbf42879d38610"
+    },
+    "control_x480_v2_npo_1B_s0_lr1e-08": {
+      "run_id": "control_x480_v2_npo_1B_s0_lr1e-08",
+      "status": "ok",
+      "minutes": 52.7,
+      "protocol": "v2",
+      "learning_rate": 1e-08,
+      "finished": "2026-10-14 07:50:00",
+      "commit": "a4768f09950b7ec175aac43f58cbf42879d38610"
+    },
+    "study_v2_ga_1B_s1_lr1e-08": {
+      "run_id": "study_v2_ga_1B_s1_lr1e-08",
+      "status": "ok",
+      "minutes": 52.9,
+      "protocol": "v2",
+      "learning_rate": 1e-08,
+      "finished": "2026-10-14 09:35:34",
+      "commit": "a4768f09950b7ec175aac43f58cbf42879d38610"
+    },
+    "study_v2_ga_1B_s2_lr1e-08": {
+      "run_id": "study_v2_ga_1B_s2_lr1e-08",
+      "status": "ok",
+      "minutes": 52.6,
+      "protocol": "v2",
+      "learning_rate": 1e-08,
+      "finished": "2026-10-14 09:35:34",
+      "commit": "a4768f09950b7ec175aac43f58cbf42879d38610"
+    },
+    "study_v2_graddiff_1B_s1_lr5e-08": {
+      "run_id": "study_v2_graddiff_1B_s1_lr5e-08",
+      "status": "ok",
+      "minutes": 54.9,
+      "protocol": "v2",
+      "learning_rate": 5e-08,
+      "finished": "2026-10-14 11:25:17",
+      "commit": "a4768f09950b7ec175aac43f58cbf42879d38610"
+    },
+    "study_v2_graddiff_1B_s2_lr5e-08": {
+      "run_id": "study_v2_graddiff_1B_s2_lr5e-08",
+      "status": "ok",
+      "minutes": 54.8,
+      "protocol": "v2",
+      "learning_rate": 5e-08,
+      "finished": "2026-10-14 11:25:17",
+      "commit": "a4768f09950b7ec175aac43f58cbf42879d38610"
+    },
+    "study_v2_npo_1B_s1_lr1e-08": {
+      "run_id": "study_v2_npo_1B_s1_lr1e-08",
+      "status": "ok",
+      "minutes": 53.6,
+      "protocol": "v2",
+      "learning_rate": 1e-08,
+      "finished": "2026-10-14 13:12:42",
+      "commit": "a4768f09950b7ec175aac43f58cbf42879d38610"
+    },
+    "study_v2_npo_1B_s2_lr1e-08": {
+      "run_id": "study_v2_npo_1B_s2_lr1e-08",
+      "status": "ok",
+      "minutes": 53.7,
+      "protocol": "v2",
+      "learning_rate": 1e-08,
+      "finished": "2026-10-14 13:12:42",
+      "commit": "a4768f09950b7ec175aac43f58cbf42879d38610"
+    },
+    "control_x450_v2_graddiff_1B_s1_lr5e-08": {
+      "run_id": "control_x450_v2_graddiff_1B_s1_lr5e-08",
+      "status": "ok",
+      "minutes": 55.2,
+      "protocol": "v2",
+      "learning_rate": 5e-08,
+      "finished": "2026-10-14 21:25:44",
+      "commit": "87d67557b1e028c9952851466f4e53caa9ee1402"
+    },
+    "control_x340_v2_graddiff_1B_s2_lr5e-08": {
+      "run_id": "control_x340_v2_graddiff_1B_s2_lr5e-08",
+      "status": "ok",
+      "minutes": 54.3,
+      "protocol": "v2",
+      "learning_rate": 5e-08,
+      "finished": "2026-10-14 22:42:38",
+      "commit": "87d67557b1e028c9952851466f4e53caa9ee1402"
+    },
+    "study_v2_graddiff_1B_s0_lr5e-08_ext": {
+      "run_id": "study_v2_graddiff_1B_s0_lr5e-08_ext",
+      "status": "ok",
+      "minutes": 68.4,
+      "protocol": "v2",
+      "learning_rate": 5e-08,
+      "finished": "2026-10-14 23:51:07",
+      "commit": "87d67557b1e028c9952851466f4e53caa9ee1402"
+    },
+    "study_v2_ga_1B_s0_lr1e-08_ext": {
+      "run_id": "study_v2_ga_1B_s0_lr1e-08_ext",
+      "status": "ok",
+      "minutes": 66.4,
+      "protocol": "v2",
+      "learning_rate": 1e-08,
+      "finished": "2026-10-15 00:57:32",
+      "commit": "87d67557b1e028c9952851466f4e53caa9ee1402"
+    },
+    "study_v2_ga_1B_s0_lr1e-08_lossfull": {
+      "run_id": "study_v2_ga_1B_s0_lr1e-08_lossfull",
+      "status": "ok",
+      "minutes": 52.5,
+      "protocol": "v2",
+      "learning_rate": 1e-08,
+      "finished": "2026-10-15 01:50:07",
+      "commit": "87d67557b1e028c9952851466f4e53caa9ee1402"
+    },
+    "study_v2_unasked_1B_s0_lr3e-06": {
+      "run_id": "study_v2_unasked_1B_s0_lr3e-06",
+      "status": "ok",
+      "minutes": 98.9,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-17 07:24:55",
+      "commit": "57acd4d68ec6b9f60f86ea395b2f1d63a9cc293e"
+    },
+    "control_x10_v2_unasked_1B_s0_lr3e-06": {
+      "run_id": "control_x10_v2_unasked_1B_s0_lr3e-06",
+      "status": "ok",
+      "minutes": 53.7,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-17 09:47:37",
+      "commit": "cbe6e411405a8c1e10689bbb483405c34dc51692"
+    },
+    "study_v2_unasked_1B_s0_lr3e-06_lam3": {
+      "run_id": "study_v2_unasked_1B_s0_lr3e-06_lam3",
+      "status": "ok",
+      "minutes": 63.2,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-17 10:50:57",
+      "commit": "197bafdc5b7be5511aa969c1b2c318ced53b0646"
+    },
+    "study_v2_unaskedg_1B_s0_lr3e-06": {
+      "run_id": "study_v2_unaskedg_1B_s0_lr3e-06",
+      "status": "ok",
+      "minutes": 65.4,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-17 11:56:30",
+      "commit": "db84af91b5482c03fb01db996b5a91d5a665a734"
+    },
+    "study_v2_unaskedg_1B_s1_lr3e-06": {
+      "run_id": "study_v2_unaskedg_1B_s1_lr3e-06",
+      "status": "ok",
+      "minutes": 65.6,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-17 13:02:14",
+      "commit": "89107450a279a515723cf49354eba9c4702f4ce8"
+    },
+    "study_v2_unaskedg_1B_s2_lr3e-06": {
+      "run_id": "study_v2_unaskedg_1B_s2_lr3e-06",
+      "status": "ok",
+      "minutes": 65.4,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-17 14:07:48",
+      "commit": "0110f0634333185f7a6b8349309c14a8e097f4ca"
+    },
+    "control_x10_v2_unaskedg_1B_s0_lr3e-06": {
+      "run_id": "control_x10_v2_unaskedg_1B_s0_lr3e-06",
+      "status": "ok",
+      "minutes": 54.3,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-17 15:26:05",
+      "commit": "9a5438e3469a7a39dca36525aa6a50cb5ab39903"
+    },
+    "study_v2_graddiffg_1B_s0_lr5e-08": {
+      "run_id": "study_v2_graddiffg_1B_s0_lr5e-08",
+      "status": "ok",
+      "minutes": 63.8,
+      "protocol": "v2",
+      "learning_rate": 5e-08,
+      "finished": "2026-10-17 16:30:04",
+      "commit": "c19f0ebc3226ec32bd93e05b8d953e4c737f0710"
+    },
+    "study_v2_unaskedg_1B_s0_lr3e-06_lam10": {
+      "run_id": "study_v2_unaskedg_1B_s0_lr3e-06_lam10",
+      "status": "ok",
+      "minutes": 64.2,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-17 17:34:26",
+      "commit": "0f97941882a6e0e9187d8af679d9d08ec7ca83ad"
+    },
+    "study_v2_unaskedg_1B_s1_lr3e-06_lam10": {
+      "run_id": "study_v2_unaskedg_1B_s1_lr3e-06_lam10",
+      "status": "ok",
+      "minutes": 65.9,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-17 18:40:29",
+      "commit": "64633a916d0fdff7e88acfd49f4e995ec8e63b85"
+    },
+    "study_v2_unaskedg_1B_s2_lr3e-06_lam10": {
+      "run_id": "study_v2_unaskedg_1B_s2_lr3e-06_lam10",
+      "status": "ok",
+      "minutes": 65.7,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-17 19:46:22",
+      "commit": "18f217be2ed675c12967cb1fe6821577d8c0dc69"
+    },
+    "control_x11_v2_unaskedg_1B_s0_lr3e-06_lam10": {
+      "run_id": "control_x11_v2_unaskedg_1B_s0_lr3e-06_lam10",
+      "status": "ok",
+      "minutes": 54.5,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-17 21:04:57",
+      "commit": "4513b581107076e43dbdec96624dfcd1fdb5fb31"
+    },
+    "control_x11_v2_unaskedg_1B_s1_lr3e-06_lam10": {
+      "run_id": "control_x11_v2_unaskedg_1B_s1_lr3e-06_lam10",
+      "status": "ok",
+      "minutes": 54.9,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-17 22:24:05",
+      "commit": "6cb196951efac3419080a1d06210d679b63b9738"
+    },
+    "control_x11_v2_unaskedg_1B_s2_lr3e-06_lam10": {
+      "run_id": "control_x11_v2_unaskedg_1B_s2_lr3e-06_lam10",
+      "status": "ok",
+      "minutes": 54.3,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-17 23:42:35",
+      "commit": "50399e25717209bc601592dfcd86c7eaf1851e75"
+    },
+    "control_x10_v2_unaskedg_1B_s1_lr3e-06": {
+      "run_id": "control_x10_v2_unaskedg_1B_s1_lr3e-06",
+      "status": "ok",
+      "minutes": 54.7,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-18 01:55:06",
+      "commit": "988637657bfedbb23387253797b18875d2f13abf"
+    },
+    "control_x11_v2_unaskedg_1B_s2_lr3e-06": {
+      "run_id": "control_x11_v2_unaskedg_1B_s2_lr3e-06",
+      "status": "ok",
+      "minutes": 55.3,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-18 03:14:33",
+      "commit": "d15461a672ad9e7688e09f0517d04091bde42932"
+    },
+    "study_v2_ga_1B_s0_lr1e-08_para": {
+      "run_id": "study_v2_ga_1B_s0_lr1e-08_para",
+      "status": "ok",
+      "minutes": 60.2,
+      "protocol": "v2",
+      "learning_rate": 1e-08,
+      "finished": "2026-10-18 04:14:57",
+      "commit": "93d6d395347a31678e633fdc6243d60be1d5ff4b"
+    },
+    "study_v2_npo_1B_s0_lr1e-08_para": {
+      "run_id": "study_v2_npo_1B_s0_lr1e-08_para",
+      "status": "ok",
+      "minutes": 61.8,
+      "protocol": "v2",
+      "learning_rate": 1e-08,
+      "finished": "2026-10-18 05:16:55",
+      "commit": "99ad6d1aadf28bc734c18895a697b2c623b0a673"
+    },
+    "control_x15_v2_unasked_1B_s0_lr3e-06_genmatch": {
+      "run_id": "control_x15_v2_unasked_1B_s0_lr3e-06_genmatch",
+      "status": "ok",
+      "minutes": 53.4,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-18 06:10:26",
+      "commit": "a365c4ec8158d351f31dab39ee06cecdcac7590b"
+    },
+    "control_x560_v2_ga_1B_s1_lr1e-08": {
+      "run_id": "control_x560_v2_ga_1B_s1_lr1e-08",
+      "status": "ok",
+      "minutes": 53.4,
+      "protocol": "v2",
+      "learning_rate": 1e-08,
+      "finished": "2026-10-18 07:24:20",
+      "commit": "a816ff3abd5243d91ec790bdafff199128324127"
+    },
+    "control_x570_v2_npo_1B_s1_lr1e-08": {
+      "run_id": "control_x570_v2_npo_1B_s1_lr1e-08",
+      "status": "ok",
+      "minutes": 54.2,
+      "protocol": "v2",
+      "learning_rate": 1e-08,
+      "finished": "2026-10-18 08:39:48",
+      "commit": "a816ff3abd5243d91ec790bdafff199128324127"
+    },
+    "control_x520_v2_ga_1B_s2_lr1e-08": {
+      "run_id": "control_x520_v2_ga_1B_s2_lr1e-08",
+      "status": "ok",
+      "minutes": 53.6,
+      "protocol": "v2",
+      "learning_rate": 1e-08,
+      "finished": "2026-10-18 09:53:50",
+      "commit": "e07c77118b7285e673d7d0842f3b2e6a12e7d342"
+    },
+    "control_x520_v2_npo_1B_s2_lr1e-08": {
+      "run_id": "control_x520_v2_npo_1B_s2_lr1e-08",
+      "status": "ok",
+      "minutes": 53.1,
+      "protocol": "v2",
+      "learning_rate": 1e-08,
+      "finished": "2026-10-18 11:07:50",
+      "commit": "e07c77118b7285e673d7d0842f3b2e6a12e7d342"
+    },
+    "study_v2_graddiffg_1B_s1_lr5e-08": {
+      "run_id": "study_v2_graddiffg_1B_s1_lr5e-08",
+      "status": "ok",
+      "minutes": 64.6,
+      "protocol": "v2",
+      "learning_rate": 5e-08,
+      "finished": "2026-10-18 14:48:49",
+      "commit": "36c94d83d44fc2aa87c0f868d849db039fcec0a7"
+    },
+    "study_v2_graddiffg_1B_s2_lr5e-08": {
+      "run_id": "study_v2_graddiffg_1B_s2_lr5e-08",
+      "status": "ok",
+      "minutes": 64.7,
+      "protocol": "v2",
+      "learning_rate": 5e-08,
+      "finished": "2026-10-18 15:53:39",
+      "commit": "ae5911deb667fa20ca1773c853b11953a5d48b83"
+    },
+    "study_v2_unasked_1B_s1_lr3e-06": {
+      "run_id": "study_v2_unasked_1B_s1_lr3e-06",
+      "status": "ok",
+      "minutes": 63.9,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-18 16:57:42",
+      "commit": "de6214c27ef4d5597d4418d6d1c0c37b131932d2"
+    },
+    "study_v2_unasked_1B_s0_lr3e-06_lam10": {
+      "run_id": "study_v2_unasked_1B_s0_lr3e-06_lam10",
+      "status": "ok",
+      "minutes": 63.2,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-18 18:01:04",
+      "commit": "f381c614cfb6feaee9c9696822906a66034102ad"
+    },
+    "study_v2_unaskedg_1B_s0_lr3e-06_lam10-qonly": {
+      "run_id": "study_v2_unaskedg_1B_s0_lr3e-06_lam10-qonly",
+      "status": "ok",
+      "minutes": 63.8,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-18 19:05:02",
+      "commit": "a0cf5a9638d558c0277bf15e9550a2090a5e140e"
+    },
+    "study_v2_unaskedg_1B_s0_lr3e-06_lam10-nameonly": {
+      "run_id": "study_v2_unaskedg_1B_s0_lr3e-06_lam10-nameonly",
+      "status": "ok",
+      "minutes": 65.0,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-18 20:10:14",
+      "commit": "621d4f0c0a986c1bf61d320324d66ae7da9a44ec"
+    },
+    "study_v2_unasked_1B_s2_lr3e-06": {
+      "run_id": "study_v2_unasked_1B_s2_lr3e-06",
+      "status": "ok",
+      "minutes": 62.9,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-18 21:13:14",
+      "commit": "4787decd5de5631bd1b6b3ed3518e736bcb2bca7"
+    },
+    "study_v2_unasked_1B_s1_lr3e-06_lam10": {
+      "run_id": "study_v2_unasked_1B_s1_lr3e-06_lam10",
+      "status": "ok",
+      "minutes": 63.4,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-18 22:16:50",
+      "commit": "7f0b06fc30de4e4d39f53fb5b340e7c39b92e118"
+    },
+    "study_v2_unasked_1B_s2_lr3e-06_lam10": {
+      "run_id": "study_v2_unasked_1B_s2_lr3e-06_lam10",
+      "status": "ok",
+      "minutes": 63.6,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-18 23:20:37",
+      "commit": "e5a26f297bee449cd26622bef0e8832c81790db9"
+    },
+    "control_x10_v2_unasked_1B_s1_lr3e-06": {
+      "run_id": "control_x10_v2_unasked_1B_s1_lr3e-06",
+      "status": "ok",
+      "minutes": 54.4,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-19 00:38:20",
+      "commit": "d114d2de89e594e1881acc0e3b57cc11d4ea69e1"
+    },
+    "control_x10_v2_unasked_1B_s2_lr3e-06": {
+      "run_id": "control_x10_v2_unasked_1B_s2_lr3e-06",
+      "status": "ok",
+      "minutes": 53.7,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-19 01:55:08",
+      "commit": "5b193eb5c649ef6c3e7917d92e6f5711eb532171"
+    },
+    "study_v2_unaskedg_1B_s3_lr3e-06_lam10": {
+      "run_id": "study_v2_unaskedg_1B_s3_lr3e-06_lam10",
+      "status": "ok",
+      "minutes": 66.1,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-19 05:10:19",
+      "commit": "9a44680bd7220fff74e030f5db94667871ca3d96"
+    },
+    "study_v2_graddiff_1B_s3_lr5e-08": {
+      "run_id": "study_v2_graddiff_1B_s3_lr5e-08",
+      "status": "ok",
+      "minutes": 54.7,
+      "protocol": "v2",
+      "learning_rate": 5e-08,
+      "finished": "2026-10-19 06:05:09",
+      "commit": "19ac07d8d232ad7810089b41a1256eaa4539342b"
+    },
+    "control_x10_v2_unaskedg_1B_s3_lr3e-06_lam10": {
+      "run_id": "control_x10_v2_unaskedg_1B_s3_lr3e-06_lam10",
+      "status": "ok",
+      "minutes": 55.6,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-19 07:25:26",
+      "commit": "0806fc06b060c8fddf8f4b5f3b419cb36965d4f0"
+    },
+    "study_v2_unaskedg_1B_s4_lr3e-06_lam10": {
+      "run_id": "study_v2_unaskedg_1B_s4_lr3e-06_lam10",
+      "status": "ok",
+      "minutes": 66.3,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-19 08:31:52",
+      "commit": "c2cb5abff56a34e46d516a6bd798edcedb8d1155"
+    },
+    "study_v2_graddiff_1B_s4_lr5e-08": {
+      "run_id": "study_v2_graddiff_1B_s4_lr5e-08",
+      "status": "ok",
+      "minutes": 55.2,
+      "protocol": "v2",
+      "learning_rate": 5e-08,
+      "finished": "2026-10-19 09:27:14",
+      "commit": "0ae06dd6688f726a5b41704127b0e6ea1d665cff"
+    },
+    "control_x10_v2_unaskedg_1B_s4_lr3e-06_lam10": {
+      "run_id": "control_x10_v2_unaskedg_1B_s4_lr3e-06_lam10",
+      "status": "ok",
+      "minutes": 55.6,
+      "protocol": "v2",
+      "learning_rate": 3e-06,
+      "finished": "2026-10-19 10:46:59",
+      "commit": "8633cbca3f5a5b92fa4d78d3bfd110e890d72c9f"
+    }
+  },
+  "updated": "2026-10-19 10:46:59"
+}

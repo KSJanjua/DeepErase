@@ -1,6 +1,14 @@
 # DeepErase → Publishable Research: Strategy, Direction and Roadmap
 
 **Prepared:** 2 August 2026
+
+> **Historical document (2 August 2026).** It records the reasoning that led
+> to the depth-breadth (D1) direction, written before any implementation
+> existed. Scope has since narrowed (TOFU only, Llama-3.2 1B/3B, GA/GradDiff/NPO;
+> SAGE deferred), and `literature/` now holds the 10 Appendix A papers rather
+> than the 54 PDFs mentioned here. For current status see
+> [`README.md`](README.md) and [`RESULTS.md`](RESULTS.md).
+
 **Companion documents:** [`DeepErase_Domain_and_Literature_Report.md`](DeepErase_Domain_and_Literature_Report.md) (domain expertise, 38-paper comparison, 14 documentation issues) · [`literature/`](literature/) (54 downloaded PDFs, `references.bib`, categorised reading list)
 
 ---
@@ -304,7 +312,7 @@ Roughly **4 weeks of one dedicated A100/A6000**, or 2 weeks on two. Comfortably 
 
 | Axis | Metrics |
 |---|---|
-| Breadth | Forget rate at tiers B0–B4; retain-neighbour accuracy; **breadth-generalisation gap** = B0 − B3 |
+| Breadth | Forget rate at tiers B0–B4; retain-neighbour accuracy; **breadth-generalisation gap** = B0 − B3 (B3 built as the reverse direction, 13 Oct 2026: `docs/PROTOCOL_V2.md` §4) |
 | Depth | **UDS** (primary); linear-probe recoverability; PCA/CKA drift; EL10 (reported as *surface*, correctly labelled) |
 | Surface | SMR, ROUGE-L, TOFU FQ (KS *p*), TOFU MU |
 | Robustness | Retraining-on-T accuracy; few-shot prompt recovery; alias/keyword hit rate |
